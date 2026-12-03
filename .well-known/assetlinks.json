@@ -1,8 +1,11 @@
 [{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "io.github.hermanreforman_cmd.twa",
-        "sha256_cert_fingerprints": ["83:77:EC:56:49:64:AD:C4:E6:55:2B:44:C7:A2:2D:0F:5B:B0:BF:3B:D2:24:49:AE:1A:37:90:53:B4:DB:6D:60"]
-      }
-    }]
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.hermanreforman_cmd.twa",
+    "sha256_cert_fingerprints": [
+      "86:D0:FE:0D:03:CC:13:A7:77:FB:DE:C2:8C:0E:76:69:66:B4:22:EC:E2:3C:3A:A3:AF:DD:0F:22:FC:04:21:D7",
+      "83:77:EC:56:49:64:AD:C4:E6:55:2B:44:C7:A2:2D:0F:5B:B0:BF:3B:D2:24:49:AE:1A:37:90:53:B4:DB:6D:60"
+    ]
+  }
+}]
